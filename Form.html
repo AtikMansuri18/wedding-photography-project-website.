@@ -1,0 +1,187 @@
+<html>
+<head>
+<title>Contact Us</title>
+
+<style type="text/css">
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+/* BODY */
+body{
+    background-color:#5C4033;
+}
+
+/* TITLE */
+h1{
+    color:#F8F0E3;
+    font-size:45px;
+    text-align:center;
+    margin-top:30px;
+}
+
+/* TABLE */
+table{
+    width:500px;
+    border-collapse:collapse;
+    background:#ffffed;
+    font-size:18px;
+    margin:30px auto;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+td{
+    padding:12px;
+    color:#5C4033;
+    border:1px solid #5c4033;
+}
+
+/* INPUT */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"]{
+    padding:8px;
+    margin-top:5px;
+    width:100%;
+    border-radius:5px;
+    border:1px solid #5c4033;
+}
+
+/* RADIO */
+.gender-label{
+    margin-right:10px;
+}
+
+/* BUTTON */
+.btn-submit{
+    background:#5C4033;
+    color:#ffffed;
+    padding:10px;
+    width:100%;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn-submit:hover{
+    background:#ffffed;
+    color:#5C4033;
+    border:1px solid #5C4033;
+}
+
+/* FOOTER */
+footer{
+    color:#ffffed;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+<script type="text/javascript">
+function validateForm() {   
+    var name = document.frm.fn.value;
+    var email = document.frm.fn2.value;
+    var phone = document.frm.fn3.value;
+    var date = document.frm.fn4.value;
+    var gender = document.querySelector('input[name="gender"]:checked');
+
+    if (name === "" || !isNaN(name)) {
+        alert("Please enter valid name (letters only)");
+        document.frm.fn.focus();
+        return false;
+    }
+
+    if (email === "") {
+        alert("Please enter email");
+        document.frm.fn2.focus();
+        return false;
+    }
+
+    if (phone === "" || isNaN(phone) || phone.length < 10 || phone.length > 15) {
+        alert("Enter valid phone (10-15 digits)");
+        document.frm.fn3.focus();
+        return false;
+    }
+
+    if (date === "") {
+        alert("Select date");
+        document.frm.fn4.focus();
+        return false;
+    }
+
+    if (!gender) {
+        alert("Select gender");
+        return false;
+    }
+
+    return true;
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>Contact Us</h1>
+
+<form name="frm" action="thankyou.html" method="post" onsubmit="return validateForm()">
+
+<table>
+<tr>
+<td>NAME:
+<input type="text" name="fn" placeholder="Enter Name">
+</td>
+</tr>
+
+<tr>
+<td>EMAIL:
+<input type="email" name="fn2" placeholder="Enter Email">
+</td>
+</tr>
+
+<tr>
+<td>MOBILE NO:
+<input type="number" name="fn3" placeholder="Enter Phone Number">
+</td>
+</tr>
+
+<tr>
+<td>DATE:
+<input type="date" name="fn4">
+</td>
+</tr>
+
+<tr>
+<td>GENDER:
+<label class="gender-label">MALE <input type="radio" name="gender"></label>
+<label class="gender-label">FEMALE <input type="radio" name="gender"></label>
+</td>
+</tr>
+
+<tr>
+<td>CONTACT NO: 987546321</td>
+</tr>
+
+<tr>
+<td>
+<button type="submit" class="btn-submit">SUBMIT</button>
+</td>
+</tr>
+
+</table>
+
+</form>
+
+<footer>
+<p>Thank you for contacting us. We'll get back to you shortly.</p>
+</footer>
+
+</body>
+</html>
