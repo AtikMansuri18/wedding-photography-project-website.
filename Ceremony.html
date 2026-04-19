@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Haldi Ceremony</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#CCB647;
+}
+
+/* TITLE */
+h1{
+    color:white;
+    font-size:42px;
+    text-align:center;
+    padding:25px;
+    font-style:italic;
+    letter-spacing:2px;
+}
+
+/* GALLERY */
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding:20px;
+}
+
+.gallery img{
+    width:300px;
+    margin:12px;
+    border-radius:12px;
+    transition:0.4s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* HOVER EFFECT */
+.gallery img:hover{
+    transform:scale(1.1);
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* BUTTON */
+.btn{
+    display:block;
+    width:220px;
+    margin:30px auto;
+    padding:12px;
+    background:white;
+    text-align:center;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.btn a{
+    color:#CCB647;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+/* BUTTON HOVER */
+.btn:hover{
+    background:#5C4033;
+}
+
+.btn:hover a{
+    color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>HALDI CEREMONY</h1>
+
+<div class="gallery">
+    <img src="images/h1.jpg">
+    <img src="images/h2.jpg">
+    <img src="images/h3.jpg">
+    <img src="images/h4.jpg">
+    <img src="images/h5.jpg">
+    <img src="images/h6.jpg">
+</div>
+
+<div class="btn">
+    <a href="gallery.html">← Back to Gallery</a>
+</div>
+
+</body>
+</html>
